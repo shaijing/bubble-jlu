@@ -1,0 +1,17 @@
+[package]
+name = "bubble-jlu"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Ling Yu"]
+license = "MIT-0"
+description = "Modern Jilin University report."
+repository = "https://github.com/shaijing/bubble-jlu"
+keywords = ["Jilin University", "report"]
+categories = ["report"]
+exclude = ["images"]
+compiler = "0.13.0"
+
+[template]
+path = "template"
+entrypoint = "report.typ"
+thumbnail = "thumbnail.png"
